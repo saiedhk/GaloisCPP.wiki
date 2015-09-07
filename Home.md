@@ -16,12 +16,14 @@ Source Code Overview
 --------------------
 
 The GaloisCPP package consists of the following C++ source files:
+
 1. readme.txt: This file contains the general information about the package.
+
 2. typedefs.h: This file contains type definitions for the entire library, including Fint (field integer).
+
 3. modular_arith.h: This header file contains the required functions for performing modular arithmetic on the underlying field integers (i.e., Fints).
 
-    4. modular_arith.cpp: This file contains the implementation of the functions
-    declared in modular_arith.h file.
+4. modular_arith.cpp: This file contains the implementation of the functions declared in modular_arith.h file.
 
     5. polynomial_arith.h: This header file contains the required functions for
     performing arithmetic operations on polynomials.
