@@ -1,6 +1,6 @@
 Welcome to the GaloisCPP wiki!
 
-This C++ library provide classes and operators for arithmetic operations on general finite field elements. A field is an algebraic structure in which the operations of addition, subtraction, multiplication, and division (except by zero) can be performed, and satisfy the familiar rules of closure, commutativity, associativity and distributivity.
+This C++ library provides classes and operators for arithmetic operations on general finite field elements. A field is an algebraic structure in which the operations of addition, subtraction, multiplication, and division (except by zero) can be performed, and satisfy the familiar rules of closure, commutativity, associativity and distributivity.
 
 A finite field is a field containing a finite number of elements. The order of a finite field is the number of elements in the field. There exists a finite field F of order q if and only if q is a prime power, i.e., q = p^m, where p is a prime number, and m is a positive integer. The prime p is called the
 characteristic and m is called the dimension of the field. When m=1,  F is called a prime field, denoted GF(p). If m>1 , then F is called an extension field, denoted GF(p^m). The most widely used finite fields are those with characteristic 2, also called the binary finite fields GF(2^m). However, there are applications that benefit from the use of general finite fields GF(p^m).
@@ -16,15 +16,9 @@ Source Code Overview
 --------------------
 
 The GaloisCPP package consists of the following C++ source files:
-
-    1. readme.txt: This file contains the general information about the package.
-
-    2. typedefs.h: This file contains type definitions for the entire library,
-    including Fint (field integer).
-
-    3. modular_arith.h: This header file contains the required functions for
-    performing modular arithmetic on the underlying field integers (i.e.,
-    Fints).
+1. readme.txt: This file contains the general information about the package.
+2. typedefs.h: This file contains type definitions for the entire library, including Fint (field integer).
+3. modular_arith.h: This header file contains the required functions for performing modular arithmetic on the underlying field integers (i.e., Fints).
 
     4. modular_arith.cpp: This file contains the implementation of the functions
     declared in modular_arith.h file.
