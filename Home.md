@@ -25,56 +25,39 @@ The GaloisCPP package consists of the following C++ source files:
 
 4. modular_arith.cpp: This file contains the implementation of the functions declared in modular_arith.h file.
 
-    5. polynomial_arith.h: This header file contains the required functions for
-    performing arithmetic operations on polynomials.
+5. polynomial_arith.h: This header file contains the required functions for performing arithmetic operations on polynomials.
 
-    6. polynomial_arith.cpp: This file contains the implementation of the
-    functions declared in polynomial_arith.h file.
+6. polynomial_arith.cpp: This file contains the implementation of the functions declared in polynomial_arith.h file.
 
-    7. galoisfield.h: This header file contains the class and method definitions
-    required to create and configure a GaloisField.
+7. galoisfield.h: This header file contains the class and method definitions required to create and configure a GaloisField.
 
-    8. galoisfield.cpp: This file contains the implementation of methods
-    declared in the galoisfield.h file.
+8. galoisfield.cpp: This file contains the implementation of methods declared in the galoisfield.h file.
 
-    9. gfelement.h: This header file contains the class and method definitions
-    required to create and configure Galois field elements, i.e., GFelements.
+9. gfelement.h: This header file contains the class and method definitions required to create and configure Galois field elements, i.e., GFelements.
 
-    10. galoisfield.cpp: This file contains the implementation of methods
-    declared in the gfelement.h file.
+10. galoisfield.cpp: This file contains the implementation of methods declared in the gfelement.h file.
 
 The following C++ programs has been developed to test and to demo the package.
 
-    1. test_gfelement: This file is a test program to exercise the functionality
-    of GaloisField and GFelement classes.
+1. test_gfelement: This file is a test program to exercise the functionality of GaloisField and GFelement classes.
 
-    2. test_gfelement.in: The input file for test_gfelement.cpp.
+2. test_gfelement.in: The input file for test_gfelement.cpp.
 
-    3. test_gfelement.out: The output of test_gfelement.cpp.
+3. test_gfelement.out: The output of test_gfelement.cpp.
 
-    4. sample_app_1.cpp: A basic sample program to jumpstart the users.
+4. sample_app_1.cpp: A basic sample program to jumpstart the users.
 
-    5. sample_app_2.cpp: A sample application program (Diffie-Hellmann Key Exchange
-    over Galois Field). 
+5. sample_app_2.cpp: A sample application program (Diffie-Hellmann Key Exchange over Galois Field). 
 
-    6. sample_app_3.cpp: A demo command-line Galois Field Calculator (To be done). 
+6. sample_app_3.cpp: A demo command-line Galois Field Calculator (To be done). 
 
-    7. Makefile:  This file specifies how to compile and build the library and
-    the sample applications.
+7. Makefile:  This file specifies how to compile and build the library and the sample applications.
 
-A complete set of Javadoc style hypertext documentations for the entire package
-is available in the following file which is included in the package (just unzip
-it and start from index.htm):
+The source code contains Javadoc style comment that can be used to produce hypertext documentations for the entire package.
 
-    o GaloisCPP_documentation.zip
+The source code has been developed and tested on Microsoft Visual Studio .NET 2010. It has been also compiled and tested on GNU C++ 4.5.2.
 
-All the source code has been developed and tested on Microsoft Visual Studio
-.NET 2010. It has been also compiled and tested on GNU C++ 4.5.2.
-
-This package is ready for use, but I consider it as work in progress, and plan
-to improve and expand it when I finds the time. If you have any suggestions, bug
-reports or corrections or if this library interests you in any way, I’d be glad
-to hear from you. I hope you will enjoy using it as I enjoyed developing it.
+This package is ready for use, but I consider it as work in progress, and plan to improve and expand it when I finds the time. If you have any suggestions, bug reports or corrections or if this library interests you in any way, I’d be glad to hear from you. I hope you will enjoy using it as I enjoyed developing it.
 
 Saied H. Khayat
 Email: shk@alum.wustl.edu
